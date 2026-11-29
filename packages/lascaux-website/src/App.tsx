@@ -17,7 +17,7 @@ export function App() {
   return (
     <ErrorBoundary fallback={(error) => <InternalErrorPage error={error} />}>
       <Suspense fallback={<LoadingPage />}>
-        <Router>
+        <Router basepath={process.env.PUBLIC_URL || '/'}>
           <DiagPage path="diag" />
           <IndexPage path="/" />
           <DrawingPage path="drawings/:drawingId" />

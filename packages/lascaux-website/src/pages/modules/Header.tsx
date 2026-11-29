@@ -9,7 +9,7 @@ export function Header({ children }: Props) {
   return (
     <header className={styles.head}>
       <div className={styles.logo}>
-        <Link to="/">Lascaux Sketch 2</Link> by{' '}
+        <Link to={`${process.env.PUBLIC_URL}/`}>Lascaux Sketch 2</Link> by{' '}
         <a href="https://marcello.cellosoft.com/">marcello</a>
       </div>
       <div className={styles.middle}>{children}</div>

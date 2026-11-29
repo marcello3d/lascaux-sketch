@@ -17,7 +17,7 @@ export function InternalErrorPage({ error }: Props) {
       <h2>{error.toString()}</h2>
       <pre>{error.stack}</pre>
       <p>
-        <a href="/">Restart page</a>
+        <a href={`${process.env.PUBLIC_URL}/`}>Restart page</a>
       </p>
     </Layout>
   );

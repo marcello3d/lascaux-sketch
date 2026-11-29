@@ -63,7 +63,7 @@ export function IndexPage({ navigate }: RouteComponentProps) {
         createdAt: newDate(),
         dna: { width, height },
       });
-      navigate?.(`/drawings/${id}`);
+      navigate?.(`${process.env.PUBLIC_URL}/drawings/${id}`);
     },
     [width, height, navigate],
   );
@@ -224,7 +224,7 @@ export function IndexPage({ navigate }: RouteComponentProps) {
         </ul>
         <h2>Diagnostics</h2>
         <p>
-          Visit the <Link to="/diag">diagnostics page</Link> to see how Lascaux
+          Visit the <Link to={`${process.env.PUBLIC_URL}/diag`}>diagnostics page</Link> to see how Lascaux
           Sketch handles your device and browser
         </p>
         <h2>Changelog</h2>
